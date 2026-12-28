@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>
+            <a href="#home" aria-label="tajam home">
+                <img src="images/logo.png" alt="tajam">
+            </a>
+        </h1>
+
+        <nav aria-label="주요 메뉴">
+            <ul>
+                <li><a href="#home" aria-current="page">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#expertise">EXPERTISE</a></li>
+                <li><a href="#teams">TEAMS</a></li>
+                <li><a href="#works">WORKS</a></li>
+                <li><a href="#people-say">PEOPLE SAY</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" aria-label="메인 비주얼">
+            <ul>
+                <li class="is-active" aria-hidden="false">
+                    <article>
+                        <h2>We Are Awesome Creative Agency</h2>
+                        <p>
+                            This is Photoshop's version of Lorem Ipsum. Proin gravida nibh vel velit auctor aliquet.
+                            Aenean sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis
+                            sem nibh id elit. Duis sed odio sit amet nibh vulputate cursus a sit amet mauris.
+                            Morbi accumsan ipsum velit.
+                        </p>
+                        <a href="#about">LEARN MORE</a>
+                    </article>
+                </li>
+                <li aria-hidden="true">
+                    <article>
+                        <h2>Crafting Timeless Digital Experiences</h2>
+                        <p>
+                            We blend strategic thinking with refined visual design to build memorable brands and
+                            intuitive interfaces. From initial concept to final launch, every detail is thoughtfully
+                            crafted to connect with your audience and elevate your digital presence.
+                        </p>
+                        <a href="#about">LEARN MORE</a>
+                    </article>
+                </li>
+                <li aria-hidden="true">
+                    <article>
+                        <h2>Innovative Solutions For Modern Web</h2>
+                        <p>
+                            Our multidisciplinary team transforms bold ideas into fast, responsive, and scalable web
+                            products. Using clean architecture and modern technologies, we deliver seamless user
+                            experiences across desktop, tablet, and mobile devices.
+                        </p>
+                        <a href="#about">LEARN MORE</a>
+                    </article>
+                </li>
+                <li aria-hidden="true">
+                    <article>
+                        <h2>Your Vision Brought To Life Together</h2>
+                        <p>
+                            Great digital products begin with close collaboration and a shared passion for quality.
+                            Partner with our creative studio to turn complex challenges into simple, engaging solutions
+                            that help your business grow.
+                        </p>
+                        <a href="#about">LEARN MORE</a>
+                    </article>
+                </li>
+            </ul>
+
+            <nav aria-label="슬라이드 페이지네이션">
+                <ol>
+                    <li><button type="button" aria-label="1번 슬라이드 보기" aria-current="true"></button></li>
+                    <li><button type="button" aria-label="2번 슬라이드 보기"></button></li>
+                    <li><button type="button" aria-label="3번 슬라이드 보기"></button></li>
+                    <li><button type="button" aria-label="4번 슬라이드 보기"></button></li>
+                </ol>
+            </nav>
+        </section>
+
+        <section id="about" aria-labelledby="about-title">
+            <figure>
+                <img src="images/ci.png" alt="tajam 기하학적 피라미드 심볼">
+            </figure>
+
+            <article>
+                <h2 id="about-title">OUR STORY</h2>
+                <p>
+                    This is Photoshop's version of Lorem Ipsum. Proin gravida nibh vel velit auctor aliquet.
+                    Aenean sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis
+                    sem nibh id elit. Duis sed odio sit amet nibh vulputate cursus
+                </p>
+                <p>
+                    Morbi accumsan ipsum velit. Nam nec tellus a odio tincidunt auctor a ornare odio.
+                    Sed non mauris vitae erat consequat auctor eu in elit. Class aptent taciti sociosqu
+                    ad litora torquent per conubia nostra, per inceptos himenaeos.
+                </p>
+                <a href="#story-detail">LEARN MORE</a>
+            </article>
+        </section>
+
+        <section id="video" aria-labelledby="video-title">
+            <button type="button" aria-labelledby="video-title">
+                <svg width="38" height="42" viewBox="0 0 38 42" fill="none" aria-hidden="true">
+                    <polygon points="3,3 34,21 3,39" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
+                </svg>
+            </button>
+            <h2 id="video-title">WATCH OUR STORY</h2>
+        </section>
+
+        <section id="expertise" aria-labelledby="expertise-title">
+            <h2 id="expertise-title">EXPERTISE</h2>
+            <p>Lorem ipsum dolor sit amet proin gravida nibh vel velit</p>
+
+
+            <ul>
+                <li>
+                    <h3>WEB DESIGN &amp; DEVELOPMENT</h3>
+                    <p>
+                        This is Photoshop's version of Lorem Ipsum. Proin gravida nibh vel velit
+                        auctor aliquet Aenean.
+                    </p>
+                </li>
+                <li>
+                    <h3>BRANDING IDENTITY</h3>
+                    <p>
+                        This is Photoshop's version of Lorem Ipsum. Proin gravida nibh vel velit
+                        auctor aliquet Aenean.
+                    </p>
+                </li>
+                <li>
+                    <h3>MOBILE APP</h3>
+                    <p>
+                        This is Photoshop's version of Lorem Ipsum. Proin gravida nibh vel velit
+                        auctor aliquet Aenean.
+                    </p>
+                </li>
+                <li>
+                    <h3>SEARCH ENGINE OPTIMIZATION</h3>
+                    <p>
+                        This is Photoshop's version of Lorem Ipsum. Proin gravida nibh vel velit
+                        auctor aliquet Aenean.
+                    </p>
+                </li>
+                <li>
+                    <h3>GAME DEVELOPMENT</h3>
+                    <p>
+                        This is Photoshop's version of Lorem Ipsum. Proin gravida nibh vel velit
+                        auctor aliquet Aenean.
+                    </p>
+                </li>
+                <li>
+                    <h3>MADE WITH LOVE</h3>
+                    <p>
+                        This is Photoshop's version of Lorem Ipsum. Proin gravida nibh vel velit
+                        auctor aliquet Aenean.
+                    </p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="teams" aria-labelledby="teams-title">
+            <h2 id="teams-title">MEET OUR AMAZING TEAM</h2>
+            <p>Lorem ipsum dolor sit amet proin gravida nibh vel velit</p>
+
+            <ul>
+                <li>
+                    <figure>
+                        <img src="https://placehold.co/220x230" alt="SEMF UCUK 프로필 이미지">
+                        <figcaption>
+                            <h3>SEMF UCUK</h3>
+                            <p>CEO &amp; FOUNDER</p>
+                        </figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="https://placehold.co/220x230" alt="DIK ADALIN 프로필 이미지">
+                        <figcaption>
+                            <h3>DIK ADALIN</h3>
+                            <p>ENGINEERING</p>
+                        </figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="https://placehold.co/220x230" alt="JENG KOL 프로필 이미지">
+                        <figcaption>
+                            <h3>JENG KOL</h3>
+                            <p>DESIGNER</p>
+                        </figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="https://placehold.co/220x230" alt="PET ROMAK 프로필 이미지">
+                        <figcaption>
+                            <h3>PET ROMAK</h3>
+                            <p>MARKETING</p>
+                        </figcaption>
+                    </figure>
+                </li>
+            </ul>
+
+            <p>Become part of our dream team, let's join us !</p>
+            <a href="#contact">WE ARE HIRING</a>
+        </section>
+
+        <section id="works" aria-labelledby="works-title">
+            <h2 id="works-title">OUR WORKS</h2>
+            <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">
+                See All Project in dribbble
+            </a>
+
+            <ul>
+                <li><a href="#work-1"><img src="https://placehold.co/320x240" alt="프로젝트 1 썸네일"></a></li>
+                <li><a href="#work-2"><img src="https://placehold.co/320x240" alt="프로젝트 2 썸네일"></a></li>
+                <li><a href="#work-3"><img src="https://placehold.co/320x240" alt="프로젝트 3 썸네일"></a></li>
+                <li><a href="#work-4"><img src="https://placehold.co/320x240" alt="프로젝트 4 썸네일"></a></li>
+                <li><a href="#work-5"><img src="https://placehold.co/320x240" alt="프로젝트 5 썸네일"></a></li>
+                <li><a href="#work-6"><img src="https://placehold.co/320x240" alt="프로젝트 6 썸네일"></a></li>
+                <li><a href="#work-7"><img src="https://placehold.co/320x240" alt="프로젝트 7 썸네일"></a></li>
+                <li><a href="#work-8"><img src="https://placehold.co/320x240" alt="프로젝트 8 썸네일"></a></li>
+                <li><a href="#work-9"><img src="https://placehold.co/320x240" alt="프로젝트 9 썸네일"></a></li>
+                <li><a href="#work-10"><img src="https://placehold.co/320x240" alt="프로젝트 10 썸네일"></a></li>
+                <li><a href="#work-11"><img src="https://placehold.co/320x240" alt="프로젝트 11 썸네일"></a></li>
+                <li><a href="#work-12"><img src="https://placehold.co/320x240" alt="프로젝트 12 썸네일"></a></li>
+            </ul>
+
+            <button type="button">LOAD MORE</button>
+        </section>
+
+        <section id="people-say" aria-label="고객 추천사">
+            <ul>
+                <li>
+                    <figure>
+                        <blockquote>
+                            <p>
+                                This is Photoshop's version of Lorem Ipsum. Proin gravida nibh vel velit auctor aliquet.
+                                Aenean sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis
+                                sem nibh id elit. Duis sed odio sit amet nibh vulputate cursus a sit amet mauris.
+                                Morbi accumsan ipsum velit. Nam nec tellus a odio tincidunt auctor a ornare odio.
+                                Sed non mauris vitae erat consequat auctor eu in elit.
+                            </p>
+                        </blockquote>
+                        <figcaption>
+                            <strong>JANE GALADRIEL</strong>
+                            <span>CEO TENGKUREP</span>
+                        </figcaption>
+                    </figure>
+                </li>
+            </ul>
+
+            <nav aria-label="추천사 슬라이드 컨트롤">
+                <button type="button" aria-label="이전 추천사">
+                    <img src="images/ex_01.png" alt="" aria-hidden="true">
+                </button>
+
+                <ol>
+                    <li>
+                        <button type="button" aria-label="1번 추천사 보기">
+                            <img src="images/ex_01.png" alt="첫 번째 고객 프로필">
+                        </button>
+                    </li>
+                    <li>
+                        <button type="button" aria-label="2번 추천사 보기">
+                            <img src="images/ex_01.png" alt="두 번째 고객 프로필">
+                        </button>
+                    </li>
+                    <li>
+                        <button type="button" aria-label="JANE GALADRIEL 추천사 보기" aria-current="true">
+                            <img src="images/ex_01.png" alt="JANE GALADRIEL 프로필">
+                        </button>
+                    </li>
+                    <li>
+                        <button type="button" aria-label="4번 추천사 보기">
+                            <img src="images/ex_01.png" alt="네 번째 고객 프로필">
+                        </button>
+                    </li>
+                    <li>
+                        <button type="button" aria-label="5번 추천사 보기">
+                            <img src="images/ex_01.png" alt="다섯 번째 고객 프로필">
+                        </button>
+                    </li>
+                </ol>
+
+                <button type="button" aria-label="다음 추천사">
+                    <img src="images/ex_01.png" alt="" aria-hidden="true">
+                </button>
+            </nav>
+        </section>
+
+        <section id="contact" aria-label="문의 및 주요 고객사">
+            <div>
+                <!-- !다음 구조는 실제 CSS로 배치하려면 난이도가 높은 편이기 때문에 각 좌,우로 DIV 택를 사용해 감싸주는 편이 편하다. // 내 코드는 이미 잘 되어있음. -->
+                <h2 id="contact-form-title">GIVE US A GOOD NEWS</h2>
+
+                <form action="https://formspree.io/f/mnpvodyd" method="POST" aria-labelledby="contact-form-title">
+                    <p>
+                        <input type="text" name="name" placeholder="Name" aria-label="Name" required>
+                    </p>
+                    <p>
+                        <input type="email" name="email" placeholder="Email" aria-label="Email" required>
+                    </p>
+                    <p>
+                        <input type="text" name="subject" placeholder="Subject" aria-label="Subject" required>
+                    </p>
+                    <p>
+                        <textarea name="message" placeholder="Your Message" aria-label="Your Message" required></textarea>
+                    </p>
+                    <button type="submit">SUBMIT</button>
+                </form>
+            </div>
+
+            <div>
+                <h2 id="clients-title">OUR HAPPY CLIENT</h2>
+
+                <ul aria-labelledby="clients-title">
+                    <li><img src="images/ban_01.png" alt="ZARA"></li>
+                    <li><img src="images/ban_02.png" alt="MANGO"></li>
+                    <li><img src="images/ban_03.png" alt="BARNEYS NEWYORK"></li>
+                    <li><img src="images/ban_04.png" alt="GUCCI"></li>
+                    <li><img src="images/ban_05.png" alt="Calvin Klein"></li>
+                    <li><img src="images/ban_06.png" alt="NIKE"></li>
+                    <li><img src="images/ban_07.png" alt="CONVERSE"></li>
+                    <li><img src="images/ban_08.png" alt="PUMA"></li>
+                    <li><img src="images/ban_09.png" alt="Levi's"></li>
+                    <li><img src="images/ban_10.png" alt="BILLABONG"></li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <div>
+            <a href="#home" aria-label="tajam home">
+                <img src="images/logo.png" alt="tajam">
+            </a>
+            <p>
+                lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh elit.
+                Duis sed odio sit amet auctror a ornare odio non mauris vitae erat in elit
+            </p>
+        </div>
+
+        <div>
+            <h2 id="footer-studio-title">OUR STUDIO</h2>
+            <address aria-labelledby="footer-studio-title">
+                <p>
+                    <img src="images/bul_map.png" alt="주소" aria-hidden="true">
+                    Ruko cucruk, Jl. Radio luar dalem jos<br>
+                    No.12 - 13, Kalideres - Jakarta Barat<br>
+                    11480 - Indonesia
+                </p>
+                <p>
+                    <img src="images/bul_phone.png" alt="유선연락처" aria-hidden="true">
+                    <a href="tel:+622122243333">(+62) 21-2224 3333</a>
+                </p>
+            </address>
+        </div>
+
+        <div>
+            <h2 id="footer-touch-title">STAY IN TOUCH</h2>
+            <form action="#" method="post" aria-labelledby="footer-touch-title">
+                <input type="email" name="newsletter" placeholder="Subscribe our newsletter"
+                    aria-label="Subscribe our newsletter" required>
+                <button type="submit" aria-label="뉴스레터 구독 신청">
+                    <img src="images/btn_submit.png" alt="전송" aria-hidden="true">
+                </button>
+            </form>
+
+            <ul aria-label="소셜 미디어">
+                <li>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+                        <img src="images/ico_sns_01.png" alt="Facebook">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+                        <img src="images/ico_sns_02.png" alt="Twitter">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">
+                        <img src="images/ico_sns_03.png" alt="Dribbble">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                        <img src="images/ico_sns_04.png" alt="Instagram">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://plus.google.com" target="_blank" rel="noopener noreferrer">
+                        <img src="images/ico_sns_05.png" alt="Google Plus">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">
+                        <img src="images/ico_sns_06.png" alt="YouTube">
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div>
+            <nav aria-label="하단 약관 및 도움말 메뉴">
+                <ul>
+                    <li><a href="#help">HELP</a></li>
+                    <li><a href="#terms">TERMS &amp; CONDITION</a></li>
+                    <li><a href="#privacy">PRIVACY</a></li>
+                </ul>
+            </nav>
+
+            <p><small>Copyright &copy; 2015 - Tajem Creative</small></p>
+        </div>
+    </footer>
+    <script src="js/tajam.js"></script>
+    <script src="js/scroll.js"></script>
+</body>
+<!-- 
+  slice 단축키
+  1. shift+c - 슬라이스툴 전환
+  2. z 줌 인/아웃
+  3. ctrl+1 원비율 돌리기
+  4. ctrl+click 슬라이스 대상 선택
+  5. ctrl+shift+ click 다중 대상 선택
+  6. alt+click+drag  슬라이스 대상 복제
+-->
+
+<!--
+    liveserver 장치 연동법
+    1. window+r 눌러서 프롬프트 열기
+    2. cmd
+    3. "ipconfig" 입력 후 실행
+    4. ipv4 address를 복사
+    5. 컴퓨터에서 켜져있는 live server (ex> :5500)포트번호 확인
+    6. 모바일이나 태블릿 크롬에서 ipv4 address + 포트번호 = ex> 192.168.101.135:5500
+-->
+</html>
