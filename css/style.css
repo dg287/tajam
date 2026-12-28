@@ -1,0 +1,1689 @@
+@import url('https://fonts.googleapis.com/css2?family=Hammersmith+One&family=Playfair+Display:wght@400;700;900&family=Roboto:wght@300;400;700;900&display=swap');
+
+:root {
+    --primary-color: #00e0d0;
+}
+
+/* Base */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* Header */
+/* Header */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 15px max(24px, calc(50% - 470px));
+    border-bottom: 1px solid transparent;
+    background-color: transparent;
+    transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+header.is-scrolled {
+    background-color: rgba(34, 24, 72, 0.9);
+    border-bottom-color: rgba(255, 255, 255, 0.12);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(8px);
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+header nav a {
+    display: block;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 0.025em;
+    color: #ffffff;
+    transition: color 0.2s ease;
+}
+
+header nav a[aria-current="page"],
+header nav a:hover {
+    color: var(--primary-color);
+}
+
+/* Main Visual (#home) */
+#home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 670px;
+    padding: 230px 20px 70px;
+    background: url('../images/bg_01.png') no-repeat center / cover;
+    text-align: center;
+}
+
+#home ul {
+    width: 100%;
+    max-width: 780px;
+}
+
+#home article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#home article h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: #ffffff;
+}
+
+#home article h2::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 1px;
+    margin: 22px auto 28px;
+    background-color: var(--primary-color);
+}
+
+#home article p {
+    margin-bottom: 50px;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.7;
+    letter-spacing: 0.05em;
+    color: #ffffff;
+}
+
+#home article a {
+    display: inline-block;
+    padding: 11px 16px;
+    border: 1px solid var(--primary-color);
+    border-radius: 2px;
+    font-family: 'Hammersmith One', sans-serif;
+    font-size: 16px;
+    line-height: 1;
+    color: var(--primary-color);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#home article a:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+/* Slide Pagination */
+#home nav {
+    margin-top: 125px;
+}
+
+#home nav ol {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+
+#home nav ol button {
+    display: block;
+    width: 10px;
+    height: 10px;
+    border: 1px solid #c2c2c2;
+    border-radius: 50%;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+#home nav ol button[aria-current="true"],
+#home nav ol button:hover {
+    border-color: var(--primary-color);
+    background-color: var(--primary-color);
+}
+
+/* Hero Slider Transition (#home) */
+#home ul {
+    display: grid;
+}
+
+#home ul li {
+    grid-area: 1 / 1;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(8px);
+    transition: opacity 0.45s ease, transform 0.45s ease, visibility 0.45s ease;
+}
+
+#home ul li.is-active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+/* Our Story (#about) */
+#about {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 80px 0;
+}
+
+#about figure {
+    flex: 0 0 320px;
+    display: flex;
+    justify-content: center;
+}
+
+#about article {
+    flex: 1;
+}
+
+#about article h2 {
+    margin-bottom: 24px;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #413d4b;
+}
+
+#about article p {
+    margin-bottom: 28px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.65;
+    letter-spacing: 0.03em;
+    color: rgba(65, 61, 75, 0.75);
+}
+
+#about article a {
+    display: inline-block;
+    padding: 11px 16px;
+    border: 1px solid var(--primary-color);
+    border-radius: 2px;
+    font-family: 'Hammersmith One', sans-serif;
+    font-size: 16px;
+    line-height: 1;
+    color: var(--primary-color);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#about article a:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+/* Video (#video) */
+/* Video (#video) */
+#video {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 34px;
+    min-height: 550px;
+    padding: 60px 20px;
+    background: url('../IMAGES/bg_02.png') no-repeat center / cover;
+    text-align: center;
+}
+
+#video button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    color: #ffffff;
+    transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+#video button svg {
+    display: block;
+    margin-left: 4px;
+}
+
+#video button:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    transform: scale(1.05);
+}
+
+#video h2 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    color: #ffffff;
+}
+
+/* Expertise (#expertise) */
+#expertise {
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 80px 0 100px;
+    text-align: center;
+}
+
+#expertise h2 {
+    margin-bottom: 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #413d4b;
+}
+
+#expertise > p {
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    letter-spacing: 0.075em;
+    color: rgba(47, 45, 53, 0.75);
+}
+
+#expertise > p::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 2px;
+    margin: 18px auto 48px;
+    background-color: rgba(65, 61, 75, 0.3);
+}
+
+/* 3x2 바둑판 배치 */
+#expertise ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /*
+      ? (display: grid 또는 flex
+      1. 배치와 관련된 속성을 display라고 명명함.
+      2. none: 화면상에서 지운다.
+      3. block: 너비를 기본 100%를 사용하게 하면서 상, 하 배치만 가능하게
+      4. inline-block : 너비는 자신의 너비만을 사용하게 하면서 좌,우 배치가 가능하게.(브라우저 크기에 따라 떨어지고 올라옴)
+      5. gird : 열 배치에 강함.
+      6. flex : 열,행의 변칙적인 배치에 강함.
+    */
+}
+
+#expertise li {
+    padding: 38px 32px;
+}
+
+/* 시안과 동일한 바둑판 안쪽 십자 구분선 */
+#expertise li:nth-child(-n+3) {
+    border-bottom: 1px solid #ebebeb;
+}
+
+#expertise li:not(:nth-child(3n)) {
+    border-right: 1px solid #ebebeb;
+}
+
+/* 아이콘 박스 공통 규격 */
+#expertise li::before {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 32px;
+}
+
+/* ico_01 ~ ico_06 1:1 매칭 */
+#expertise li:nth-child(1)::before {
+    background: url('../images/ico_01.png') no-repeat center;
+}
+
+#expertise li:nth-child(2)::before {
+    background: url('../images/ico_02.png') no-repeat center;
+}
+
+#expertise li:nth-child(3)::before {
+    background: url('../images/ico_03.png') no-repeat center;
+}
+
+#expertise li:nth-child(4)::before {
+    background: url('../images/ico_04.png') no-repeat center;
+}
+
+#expertise li:nth-child(5)::before {
+    background: url('../images/ico_05.png') no-repeat center;
+}
+
+#expertise li:nth-child(6)::before {
+    background: url('../images/ico_06.png') no-repeat center;
+}
+
+/* ! 위 background - shorthand 반복 코드를 작성하는 아쉬움이 있다. */
+#expertise li h3 {
+    margin-bottom: 18px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    color: #413d4b;
+}
+
+#expertise li p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.6;
+    letter-spacing: 0.05em;
+    color: rgba(51, 51, 51, 0.75);
+}
+
+/* Meet Our Amazing Team (#teams) */
+#teams {
+    padding: 70px 20px;
+    background: url('../images/bg_03.png') no-repeat center / cover;
+    text-align: center;
+    color: #ffffff;
+}
+
+#teams h2 {
+    margin-bottom: 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #ffffff;
+}
+
+/* 첫 번째 설명글에만 부제목 스타일 및 구분선 적용 */
+#teams > p:first-of-type {
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    letter-spacing: 0.075em;
+    color: #f9f9f9;
+}
+
+#teams > p:first-of-type::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 2px;
+    margin: 18px auto 48px;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* 940px 가이드라인 내 4열 배치 */
+#teams ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 940px;
+    margin: 0 auto 70px;
+}
+
+#teams li figure {
+    border: 1px solid rgba(225, 225, 225, 0.5);
+}
+
+#teams li figure img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+#teams li figcaption {
+    padding: 20px 10px 24px;
+}
+
+#teams li figcaption h3 {
+    margin-bottom: 8px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    color: #ffffff;
+}
+
+#teams li figcaption p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 13px;
+    font-weight: 300;
+    color: rgba(250, 250, 250, 0.7);
+}
+
+/* 하단 채용 안내 문구 및 버튼 */
+#teams > p:last-of-type {
+    margin-bottom: 26px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+    color: #f3f3f3;
+}
+
+#teams > a {
+    display: inline-block;
+    padding: 11px 16px;
+    border: 1px solid var(--primary-color);
+    border-radius: 2px;
+    font-family: 'Hammersmith One', sans-serif;
+    font-size: 16px;
+    line-height: 1;
+    color: var(--primary-color);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#teams > a:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+/* Our Works (#works) */
+#works {
+    display: grid;
+    grid-template-columns: minmax(20px, 1fr) minmax(0, 470px) minmax(0, 470px) minmax(20px, 1fr);
+    align-items: center;
+    padding: 70px 0;
+}
+
+/* 940px 가이드라인 좌측: 제목 */
+#works h2 {
+    grid-column: 2 / 3;
+    justify-self: start;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #413d4b;
+}
+
+/* 940px 가이드라인 우측: dribbble 링크 */
+#works > a {
+    grid-column: 3 / 4;
+    justify-self: end;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+    color: #413d4b;
+    transition: color 0.2s ease;
+}
+
+#works > a::after {
+    content: '\203A';
+    margin-left: 8px;
+    font-size: 18px;
+    line-height: 1;
+    vertical-align: -1px;
+}
+
+#works > a:hover {
+    color: var(--primary-color);
+}
+
+/* 화면 전체 폭 6열 유동 그리드 */
+#works ul {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    margin: 70px 0;
+}
+
+#works li a {
+    display: block;
+    overflow: hidden;
+}
+
+#works li img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+#works li a:hover img {
+    transform: scale(1.05);
+}
+
+/* 하단 LOAD MORE 버튼 */
+#works > button {
+    grid-column: 2 / 4;
+    justify-self: center;
+    padding: 11px 28px;
+    border: 1px solid var(--primary-color);
+    border-radius: 2px;
+    font-family: 'Hammersmith One', sans-serif;
+    font-size: 16px;
+    line-height: 1;
+    color: var(--primary-color);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#works > button:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+/* People Say (#people-say) */
+#people-say {
+    padding: 70px 20px;
+    background: url('../images/bg_04.png') no-repeat center / cover;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* 상단 중앙 쌍따옴표 아이콘 */
+#people-say::before {
+    content: '';
+    display: block;
+    width: 32px;
+    height: 26px;
+    margin: 0 auto 40px;
+    background: url('../images/quote.png') no-repeat center / contain;
+}
+
+/* 전체 가이드(940px)에 닿지 않도록 770px 안쪽으로 제한 */
+#people-say ul {
+    max-width: 770px;
+    margin: 0 auto 45px;
+}
+
+#people-say ul li {
+    width: 100%;
+}
+
+/* 추후 JS 슬라이더 전환 대비: 비활성 슬라이드 제어용 */
+#people-say ul li[aria-hidden="true"],
+#people-say ul li.is-hidden {
+    display: none;
+}
+
+#people-say blockquote p {
+    margin-bottom: 50px;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.625;
+    letter-spacing: 0.025em;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+#people-say figcaption strong {
+    display: block;
+    margin-bottom: 8px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    color: #ffffff;
+}
+
+#people-say figcaption span {
+    display: block;
+    font-family: 'Roboto', sans-serif;
+    font-size: 13px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* 썸네일 페이저 (섹션 정중앙 배치) */
+#people-say nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+/* 좌·우 화살표 버튼: SVG 배경 처리 */
+#people-say nav > button {
+    width: 24px;
+    height: 36px;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.6;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* 기존 HTML에 남아있을 수 있는 좌우 버튼 내 img 중복 노출 방지 */
+#people-say nav > button img {
+    display: none;
+}
+
+#people-say nav > button[aria-label="이전 추천사"] {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='22' viewBox='0 0 12 22' fill='none'%3E%3Cpath d='M11 1L1 11L11 21' stroke='%23ffffff' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+#people-say nav > button[aria-label="다음 추천사"] {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='22' viewBox='0 0 12 22' fill='none'%3E%3Cpath d='M1 1L11 11L1 21' stroke='%23ffffff' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+#people-say nav > button:hover {
+    opacity: 1;
+}
+
+/* 아바타 썸네일 목록 */
+#people-say nav ol {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+#people-say nav ol button {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    overflow: hidden;
+    opacity: 0.65;
+    transition: width 0.3s ease, height 0.3s ease, opacity 0.3s ease;
+}
+
+#people-say nav ol button img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 현재 선택된 썸네일 강조 (시안의 큰 원형 사이즈 & JS 연동 대비) */
+#people-say nav ol button[aria-current="true"],
+#people-say nav ol button.is-active,
+#people-say nav ol button:hover {
+    opacity: 1;
+}
+
+#people-say nav ol button[aria-current="true"],
+#people-say nav ol button.is-active {
+    width: 70px;
+    height: 70px;
+}
+
+/* People Say Text Fade Transition */
+#people-say ul li figure {
+    transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+#people-say ul li figure.is-fading {
+    opacity: 0;
+    transform: translateY(6px);
+}
+
+/* Contact (#contact) */
+#contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 100px;
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 70px 0;
+}
+
+#contact > div:first-child {
+    flex: 1;
+    max-width: 460px;
+}
+
+#contact > div:last-child {
+    flex: 0 0 380px;
+}
+
+#contact h2 {
+    margin-bottom: 35px;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #413d4b;
+}
+
+/* 좌측 폼 영역 (GIVE US A GOOD NEWS) */
+#contact form p {
+    margin-bottom: 22px;
+}
+
+#contact form input,
+#contact form textarea {
+    width: 100%;
+    padding: 14px 20px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    color: #413d4b;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+#contact form input {
+    height: 45px;
+}
+
+#contact form textarea {
+    height: 200px;
+    resize: none; /* ! none : css 최대 부정사 */
+}
+
+#contact form input::placeholder,
+#contact form textarea::placeholder {
+    color: rgba(65, 61, 75, 0.5);
+}
+
+#contact form input:focus,
+#contact form textarea:focus {
+    border-color: var(--primary-color);
+}
+
+#contact form button[type="submit"] {
+    display: inline-block;
+    padding: 11px 32px;
+    border: 1px solid var(--primary-color);
+    border-radius: 2px;
+    font-family: 'Hammersmith One', sans-serif;
+    font-size: 16px;
+    line-height: 1;
+    color: var(--primary-color);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#contact form button[type="submit"]:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+/* 우측 클라이언트 배너 (OUR HAPPY CLIENT) */
+#contact ul {
+    display: grid;
+    grid-template-columns: repeat(2, 162px);
+    gap: 20px 56px;
+}
+
+#contact ul li {
+    width: 162px;
+    height: 70px;
+}
+
+#contact ul li img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Contact Form 전송 상태 및 알림 메시지 */
+#contact form button[type="submit"]:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#contact form p.form-status {
+    margin-top: 16px;
+    margin-bottom: 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+#contact form p.form-status.is-success {
+    color: #00a89c;
+}
+
+#contact form p.form-status.is-error {
+    color: #d93025;
+}
+
+/* Footer */
+footer {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 70px 30px;
+    padding: 70px max(20px, calc(50% - 470px));
+    background: url('../images/bg_05.png') no-repeat center / cover;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.85;
+    letter-spacing: 0.025em;
+    color: #ffffff;
+}
+
+footer h2 {
+    margin-top: 12px;
+    margin-bottom: 34px;
+    font-size: 15px;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    color: #ffffff;
+}
+
+/* 1번 박스: 로고 & 브랜드 소개 */
+footer > div:nth-child(1) a {
+    display: inline-block;
+    margin-bottom: 24px;
+}
+
+/* 2번 박스: OUR STUDIO (위치/전화 아이콘 & 텍스트 정렬) */
+footer address {
+    font-style: normal;
+}
+
+footer address p {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+footer address p:first-child {
+    margin-bottom: 16px;
+}
+
+footer address p:first-child img {
+    margin-top: 5px;
+}
+
+footer address p:last-child {
+    align-items: center;
+}
+
+footer address p img {
+    flex-shrink: 0;
+}
+
+footer address a:hover {
+    color: var(--primary-color);
+}
+
+/* 3번 박스: STAY IN TOUCH (뉴스레터 폼 & SNS 아이콘) */
+footer form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 26px;
+}
+
+footer form input[type="email"] {
+    flex: 1;
+    min-width: 0;
+    height: 45px;
+    padding: 0 15px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    background: transparent;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 300;
+    color: #ffffff;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+footer form input[type="email"]::placeholder {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+footer form input[type="email"]:focus {
+    border-color: var(--primary-color);
+}
+
+footer form button[type="submit"] {
+    flex: 0 0 70px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.5);
+    transition: background-color 0.2s ease;
+}
+
+footer form button[type="submit"]:hover {
+    background-color: var(--primary-color);
+}
+
+footer > div:nth-child(3) ul {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+footer > div:nth-child(3) ul a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+footer > div:nth-child(3) ul a img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+footer > div:nth-child(3) ul a:hover {
+    opacity: 0.75;
+    transform: translateY(-2px);
+}
+
+/* 4번 박스: 개행 후 하단 메뉴 & 카피라이트 좌·우 분할 */
+footer > div:nth-child(4) {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer nav ul {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+footer nav a {
+    font-size: 14px;
+    font-weight: 400;
+    color: #ffffff;
+    transition: color 0.2s ease;
+}
+
+footer nav a:hover {
+    color: var(--primary-color);
+}
+
+footer > div:nth-child(4) p,
+footer > div:nth-child(4) small {
+    font-size: 14px;
+    font-weight: 400;
+    color: #ffffff;
+}
+
+/*
+M/Q Responsive(미디어쿼리를 활용한 반응형 기준)
+1. desktop : 1920 x 1080(기반)을 기준으로 제작. 최소 1280px(현재는 거의 없음). 보편적으로 1366(ibm-windows) or 1440(mac book)을 기준으로 계산함.
+2. tablet : 768 x 1024(가변)을 기준으로 제작. 최소규격은 744px(아이패드 미니 8.3)을 기준으로 계산함. 최대규격은 ???(가변수치가 너무 광범위함=데스크탑범위와 중첩)
+3. mobile : 280 x 653(가변)=(갤럭시 폴드1)을 기준으로 제작. 최대 규격은 2.504을 기준으로 계산함.
+! mobile = 일반 아이폰 맥스. 1320.. 아이패드 프로. 1668.. 이렇듯이 서로 범위가 중첩되는 상황이 많아짐.
+*/
+
+/* =========================================
+   Tablet Responsive (768px ~ 1279px)
+   ========================================= */
+@media (max-width: 1279px) {
+    /* Header: 우측 CONTACT 잘림 방지 */
+    header {
+        padding: 15px 24px;
+    }
+
+    header nav ul {
+        gap: 18px;
+    }
+
+    /* Main Visual (#home) */
+    #home {
+        min-height: 580px;
+        padding: 190px 24px 60px;
+    }
+
+    #home nav {
+        margin-top: 90px;
+    }
+
+    /* Our Story (#about): 좌우 여백 확보 & 이미지/텍스트 비율 밸런스 */
+    #about {
+        gap: 40px;
+        padding: 70px 24px;
+    }
+
+    #about figure {
+        flex: 0 0 240px;
+    }
+
+    /* Expertise (#expertise): 좌우 여백 확보 */
+    #expertise {
+        padding: 70px 24px 80px;
+    }
+
+    #expertise li {
+        padding: 32px 20px;
+    }
+
+    /* Meet Our Amazing Team (#teams): 카드 비율 왜곡 방지 */
+    #teams {
+        padding: 70px 24px;
+    }
+
+    #teams ul {
+        gap: 16px;
+        margin-bottom: 50px;
+    }
+
+    #teams li figure img {
+        height: auto;
+        aspect-ratio: 220 / 230;
+    }
+
+    /* Our Works (#works): 6열 -> 4열 전환 */
+    #works {
+        grid-template-columns: 24px minmax(0, 1fr) minmax(0, 1fr) 24px;
+    }
+
+    #works ul {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        margin: 50px 0;
+    }
+
+    /* Contact (#contact): 우측 로고 잘림 방지 & 좌우 여백 확보 */
+    #contact {
+        gap: 40px;
+        padding: 70px 24px;
+    }
+
+    #contact > div:last-child {
+        flex: 0 0 340px;
+    }
+
+    #contact ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px 24px;
+    }
+
+    #contact ul li {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 162 / 70;
+    }
+
+/* Footer */
+    footer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 50px 40px;
+        padding: 60px max(24px, calc(50% - 470px));
+    }
+
+    /* 2번 박스: 불릿 position 처리 + 안쪽 padding으로 자연스러운 개행 */
+    footer address p {
+        display: block;
+        position: relative;
+        padding-left: 30px;
+    }
+
+    footer address p br {
+        display: none;
+    }
+
+    footer address p img {
+        position: absolute;
+        left: 0;
+        top: 5px;
+        margin-top: 0;
+    }
+
+    footer address p:last-child img {
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    /* 3번 박스: 2열 연동 + SNS 아이콘 양끝 정렬 및 균등 여백 분배 */
+    footer > div:nth-child(3) {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        gap: 0 40px;
+    }
+
+    footer > div:nth-child(3) h2 {
+        grid-column: 1 / -1;
+        margin-bottom: 24px;
+    }
+
+    footer > div:nth-child(3) form {
+        margin-bottom: 0;
+    }
+
+    footer > div:nth-child(3) ul {
+        width: 100%;
+        justify-content: space-between;
+        gap: 0;
+    }
+}
+
+/* =========================================
+   Mobile Responsive (767px 이하 - Header & Floating GNB)
+   ========================================= */
+@media (max-width: 767px) {
+    header {
+        padding: 15px 20px;
+    }
+
+    /* 우측 상단 햄버거 버튼 (사각 테두리 + 3줄 라인) */
+    header > button[data-menu-toggle] {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        width: 38px;
+        height: 34px;
+        border: 1px solid rgba(255, 255, 255, 0.75);
+        border-radius: 3px;
+        transition: border-color 0.2s ease;
+    }
+
+    header > button[data-menu-toggle] span {
+        display: block;
+        width: 20px;
+        height: 2px;
+        background-color: #ffffff;
+        transition: transform 0.25s ease, opacity 0.25s ease, background-color 0.2s ease;
+    }
+
+    header > button[data-menu-toggle]:hover,
+    header > button[data-menu-toggle].is-active {
+        border-color: var(--primary-color);
+    }
+
+    header > button[data-menu-toggle]:hover span,
+    header > button[data-menu-toggle].is-active span {
+        background-color: var(--primary-color);
+    }
+
+    /* 열림 상태: 햄버거 -> X 아이콘 전환 */
+    header > button[data-menu-toggle].is-active span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    header > button[data-menu-toggle].is-active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    header > button[data-menu-toggle].is-active span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* 플로팅 메뉴 패널 (기본 숨김) */
+    header nav {
+        position: fixed;
+        top: 76px;
+        right: 20px;
+        z-index: 999;
+        width: 240px;
+        max-width: calc(100vw - 40px);
+        padding: 12px 0;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 6px;
+        background-color: rgba(34, 24, 72, 0.96);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateY(-10px);
+        transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+    }
+
+    /* 플로팅 메뉴 패널 열림 상태 */
+    header nav.is-open {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+
+    header nav ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    header nav a {
+        padding: 14px 24px;
+        font-size: 14px;
+        transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    header nav a[aria-current="page"],
+    header nav a:hover {
+        background-color: rgba(255, 255, 255, 0.05);
+    }
+
+    /* Main Visual (#home) */
+        #home {
+        min-height: 520px;
+        padding: 130px 20px 50px;
+    }
+
+    #home article h1 {
+        font-size: 26px;
+        line-height: 1.3;
+    }
+
+    #home article h1::after {
+        margin: 18px auto 22px;
+    }
+
+    #home article p {
+        margin-bottom: 36px;
+        font-size: 13px;
+        line-height: 1.65;
+    }
+
+    #home article a {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+
+    #home nav {
+        margin-top: 65px;
+    }
+
+    #home nav ol {
+        gap: 8px;
+    }
+
+        /* Our Story (#about) */
+    #about {
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    #about figure {
+        flex: none;
+        width: 180px;
+    }
+
+    #about article {
+        flex: none;
+        width: 100%;
+    }
+
+    #about article h2 {
+        margin-bottom: 18px;
+        font-size: 20px;
+    }
+
+    #about article p {
+        margin-bottom: 22px;
+        font-size: 13px;
+        line-height: 1.65;
+    }
+
+    #about article a {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+
+    /* Video (#video) */
+    #video {
+        gap: 24px;
+        min-height: 360px;
+        padding: 50px 20px;
+    }
+
+    #video button {
+        width: 84px;
+        height: 84px;
+    }
+
+    #video button svg {
+        width: 32px;
+        height: 36px;
+    }
+
+    #video h2 {
+        font-size: 14px;
+    }
+
+    /* Expertise (#expertise) */
+    #expertise {
+        padding: 60px 20px;
+    }
+
+    #expertise h2 {
+        font-size: 20px;
+    }
+
+    #expertise > p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    #expertise > p::after {
+        margin: 16px auto 36px;
+    }
+
+    /* 3열 -> 1열 세로 쌓기 */
+    #expertise ul {
+        grid-template-columns: 1fr;
+    }
+
+    /* 기존 바둑판 우측 세로선 제거 & 1~5번 하단 가로 구분선 통일 */
+    #expertise li,
+    #expertise li:not(:nth-child(3n)) {
+        padding: 32px 16px;
+        border-right: 0;
+        border-bottom: 1px solid #ebebeb;
+    }
+
+    #expertise li:last-child {
+        border-bottom: 0;
+    }
+
+    #expertise li::before {
+        margin-bottom: 22px;
+    }
+
+    #expertise li h3 {
+        margin-bottom: 14px;
+    }
+
+    #expertise li p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    /* Meet Our Amazing Team (#teams) */
+    #teams {
+        padding: 60px 20px;
+    }
+
+    #teams h2 {
+        font-size: 20px;
+        line-height: 1.3;
+    }
+
+    #teams > p:first-of-type {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    #teams > p:first-of-type::after {
+        margin: 16px auto 36px;
+    }
+
+    /* 4열 -> 1열 세로 배치 */
+    #teams ul {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        margin-bottom: 45px;
+    }
+
+    #teams li figure img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 220 / 230;
+    }
+
+    #teams li figcaption {
+        padding: 18px 12px 20px;
+    }
+
+    /* 하단 채용 안내 문구 및 버튼 */
+    #teams > p:last-of-type {
+        margin-bottom: 22px;
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    #teams > a {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+
+    /* Our Works (#works) */
+    #works {
+        grid-template-columns: 20px auto minmax(0, 1fr) 20px;
+        padding: 60px 0;
+    }
+
+    #works h2 {
+        font-size: 18px;
+        white-space: nowrap;
+    }
+
+    #works > a {
+        font-size: 12px;
+        letter-spacing: 0.02em;
+        white-space: nowrap;
+    }
+
+    #works > a::after {
+        margin-left: 4px;
+        font-size: 15px;
+    }
+
+    /* 4열 -> 1열 세로 배치 (간격 없이 꽉 차는 유동 비율) */
+    #works ul {
+        grid-template-columns: 1fr;
+        gap: 0;
+        margin: 40px 0;
+    }
+
+    /* 하단 LOAD MORE 버튼 */
+    #works > button {
+        padding: 10px 24px;
+        font-size: 14px;
+    }
+
+    /* People Say (#people-say) */
+    #people-say {
+        padding: 60px 20px;
+    }
+
+    #people-say::before {
+        margin-bottom: 28px;
+    }
+
+    #people-say ul {
+        margin-bottom: 36px;
+    }
+
+    #people-say blockquote p {
+        margin-bottom: 32px;
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    #people-say figcaption strong {
+        margin-bottom: 6px;
+        font-size: 13px;
+    }
+
+    #people-say figcaption span {
+        font-size: 12px;
+    }
+
+    /* 썸네일 페이저: 280px 초소형 화면까지 넘침/찌그러짐 방지 */
+    #people-say nav {
+        gap: clamp(8px, 3vw, 24px);
+    }
+
+    #people-say nav > button {
+        flex-shrink: 0;
+        width: 16px;
+        height: 28px;
+        background-size: 10px auto;
+    }
+
+    #people-say nav ol {
+        gap: clamp(6px, 2vw, 14px);
+    }
+
+    #people-say nav ol li,
+    #people-say nav ol button {
+        flex-shrink: 0;
+    }
+
+    #people-say nav ol button {
+        width: clamp(30px, 9.5vw, 45px);
+        height: clamp(30px, 9.5vw, 45px);
+    }
+
+    #people-say nav ol button[aria-current="true"],
+    #people-say nav ol button.is-active {
+        width: clamp(46px, 14vw, 66px);
+        height: clamp(46px, 14vw, 66px);
+    }
+
+    /* Contact (#contact) */
+    #contact {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 60px;
+        padding: 60px 20px;
+    }
+
+    /* 데스크톱/태블릿의 고정 flex-basis(340px) 및 max-width(460px) 해제 */
+    #contact > div:first-child,
+    #contact > div:last-child {
+        flex: none;
+        width: 100%;
+        max-width: none;
+    }
+
+    #contact h2 {
+        margin-bottom: 24px;
+        font-size: 20px;
+    }
+
+    /* 문의 폼 영역 */
+    #contact form p {
+        margin-bottom: 18px;
+    }
+
+    #contact form input {
+        height: 44px;
+    }
+
+    #contact form textarea {
+        height: 180px;
+    }
+
+    #contact form button[type="submit"] {
+        padding: 10px 28px;
+        font-size: 14px;
+    }
+
+    /* 고객사 로고: 280px(Fold 1)에서도 찌그러지지 않는 2열 유동 그리드 */
+    #contact ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px 20px;
+    }
+
+    #contact ul li {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 162 / 70;
+    }
+
+    /* Footer */
+    footer {
+        grid-template-columns: 1fr;
+        gap: 45px 0;
+        padding: 60px 20px;
+    }
+
+    footer h2 {
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+
+    /* 1번 박스: 로고 여백 조정 */
+    footer > div:nth-child(1) a {
+        margin-bottom: 18px;
+    }
+
+    /* 3번 박스: 태블릿 2열 해제 -> 위(폼) 아래(SNS) 세로 흐름 */
+    footer > div:nth-child(3) {
+        display: block;
+    }
+
+    footer > div:nth-child(3) h2 {
+        margin-bottom: 20px;
+    }
+
+    footer > div:nth-child(3) form {
+        margin-bottom: 24px;
+    }
+
+    footer form button[type="submit"] {
+        flex: 0 0 60px;
+    }
+
+    footer > div:nth-child(3) ul a {
+        flex-shrink: 0;
+        width: clamp(32px, 10vw, 35px);
+        height: clamp(32px, 10vw, 35px);
+    }
+
+    /* 4번 박스: 하단 메뉴 & 저작권 세로 정리 */
+    footer > div:nth-child(4) {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        text-align: center;
+    }
+
+    footer nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 22px;
+    }
+
+    footer nav a,
+    footer > div:nth-child(4) p,
+    footer > div:nth-child(4) small {
+        font-size: 13px;
+    }
+}
+
+
+
+
+
+/*
+
+    ? footer 병목 현상이 일어난 이유
+    ? 1. desktop에서 불필요한 grid 방식에 내부 flex 방식을 사용했기 때문.
+    ? 2. tablet으로 넘어오면서 열배치방식에 강한 gird 코드의 간섭과 내부 flex 배치
+    방식에 충돌로 인하여 일어남.
+    todo. p 태그 부분의 처리는 이미 구조에 있던 img 태그를 공중에 띄우고(position),
+    텍스트 부분들이 겹치지 않게 하기 위해 내부 padding을 설정하게 지시.
+    todo. sns icons의 배치는 ai가 flex로 선언해놨던 코드를 이용. 설정만 변경
+    ? flex 공간 배치 핵심 기억
+    * 1.justify - (좌, 중, 우) / align - (상, 중, 하)
+    * 2. -content(부모가 자손들을) / -items(자손들끼리) / -self(자손 당사자=혼자)
+    * 3. flex-start : justify = 좌, align = 상
+    * 4. flex-end : justify = 우, align = 하
+    * 5. center : justify. align = 중
+    * 6. space : -content계열에서만 사용 가능.
+                 -between : 첫 대상 좌측끝, 마지막 대상 우측끝에 둔 상태로 나머지 공간 균등 분배
+                 -around : 첫 대상도 마지막 대상도 부모 좌,우 사이 간격을 나머지 공간들과 균등 분배
+                 -evenly : 대상들 간 최대 간격 계산 후 남는 공간을 좌,우 부모 좌,우 사이 간격으로 배치
+*/
